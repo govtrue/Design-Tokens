@@ -1,0 +1,24 @@
+# Generated from GAX ux/sync.mjs. No package installation or external services.
+name: GovTrue UX
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: govtrue-ux-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  standard:
+    name: GovTrue UX standard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify versioned guidance and UI review evidence
+        run: |
+          echo '8728bcb7087e7a5f8c83707bf55593532b6783b6af66abda8e1b64d2b7886e88  docs/govtrue-ux/pin.json' | sha256sum --check
+          node docs/govtrue-ux/check.mjs --ci

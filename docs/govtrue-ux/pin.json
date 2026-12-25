@@ -1,0 +1,40 @@
+{
+  "product": "Design-Tokens",
+  "version": "1.0.0",
+  "source": "govtrue/GAX",
+  "uiRoots": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "files": {
+    "docs/govtrue-ux/STANDARD.md": {
+      "sha256": "ba4d99a3647751d506e668125d9196887daf72049374d68c7b23059850f3f750"
+    },
+    "docs/govtrue-ux/check.mjs": {
+      "sha256": "c0579fd75a04c9863b4ab5ceada41449c6c492cb9946fa8db6adab83d01c37ee"
+    },
+    "AGENTS.md": {
+      "section": true,
+      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+    },
+    "CLAUDE.md": {
+      "section": true,
+      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+    },
+    "GEMINI.md": {
+      "section": true,
+      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+    },
+    ".github/copilot-instructions.md": {
+      "section": true,
+      "sha256": "577042ca937de17724d078613237b4a0b9ff66958b03148a986d55e23ff5fc0b"
+    },
+    ".cursor/rules/govtrue-ux.mdc": {
+      "sha256": "7f5b31cf012658b5261f1ea89d469bb4119c5cc7509a08c760b8ef4baa587f56"
+    },
+    ".github/pull_request_template.md": {
+      "section": true,
+      "sha256": "c9278b1a9b92970a703c04aeacc45973f5bb88c50ad1fd69789ba5a14a33597d"
+    }
+  }
+}
