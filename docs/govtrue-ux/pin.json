@@ -1,6 +1,6 @@
 {
   "product": "Design-Tokens",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "source": "govtrue/GAX",
   "uiRoots": [
     "tokens.css",
@@ -8,33 +8,36 @@
   ],
   "files": {
     "docs/govtrue-ux/STANDARD.md": {
-      "sha256": "ba4d99a3647751d506e668125d9196887daf72049374d68c7b23059850f3f750"
+      "sha256": "545404a6fee27f90e02c8f36b1813fe42bf01eb1628f7a6477d6fdb34d5ef791"
+    },
+    "docs/govtrue-ux/WORKSPACES.md": {
+      "sha256": "8852be11d5e1d35b34d92678a7226dfcb95e6e92779705d0ca4b69bfb27c7f59"
     },
     "docs/govtrue-ux/check.mjs": {
       "sha256": "c0579fd75a04c9863b4ab5ceada41449c6c492cb9946fa8db6adab83d01c37ee"
     },
     "AGENTS.md": {
       "section": true,
-      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
     },
     "CLAUDE.md": {
       "section": true,
-      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
     },
     "GEMINI.md": {
       "section": true,
-      "sha256": "44a254d1b0835fbaa29f1696d0b07864dfe3179240d46265b6c18593be847d69"
+      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
     },
     ".github/copilot-instructions.md": {
       "section": true,
-      "sha256": "577042ca937de17724d078613237b4a0b9ff66958b03148a986d55e23ff5fc0b"
+      "sha256": "c2a98473595814ca74b0bfdd768cb46b1a756370a11e1016885a88abc1412118"
     },
     ".cursor/rules/govtrue-ux.mdc": {
-      "sha256": "7f5b31cf012658b5261f1ea89d469bb4119c5cc7509a08c760b8ef4baa587f56"
+      "sha256": "cdfa3ff3327175934376e40611a390e04d755cb8312b3685130cf497920cf55e"
     },
     ".github/pull_request_template.md": {
       "section": true,
-      "sha256": "c9278b1a9b92970a703c04aeacc45973f5bb88c50ad1fd69789ba5a14a33597d"
+      "sha256": "d75b9a0266f983299508fd6fcd674a518dc6cb773afd0c1f31d3ef51def557ed"
     }
   }
 }
