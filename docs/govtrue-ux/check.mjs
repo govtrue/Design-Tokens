@@ -51,7 +51,7 @@ export function review(body) {
   for (const line of body.split(/\r?\n/)) {
     // Read whole evidence lines only. Never join text across HTML comments.
     if (inComment || line.includes("<!--")) {
-      for (const marker of line.matchAll(/<!--|-->/g)) inComment = marker[0] === "<!--";
+      for (const marker of line.matchAll(/<!--|--!?>/g)) inComment = marker[0] === "<!--";
       continue;
     }
     const match = line.match(/^\s*(?:[-*]\s+)?UX (task|checks|differences|scope)\s*(?:—|:|-)\s*(.+)$/i);
