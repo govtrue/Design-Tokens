@@ -1,6 +1,6 @@
 # Workspace map · Design-Tokens
 
-GovTrue UX 1.1.0 · [Standard](STANDARD.md) · Generated from GAX ux/workspaces.mjs.
+GovTrue UX 1.2.0 · [Standard](STANDARD.md) · Generated from GAX ux/workspaces.mjs.
 
 Keep working layouts and interaction order. Align only the details that differ. Pattern references are optional. A dash means shared conventions alone. These are review suggestions from source inspection, not findings of defects or evidence of deployment.
 

@@ -1,6 +1,6 @@
 {
   "product": "Design-Tokens",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "source": "govtrue/GAX",
   "uiRoots": [
     "tokens.css",
@@ -8,36 +8,36 @@
   ],
   "files": {
     "docs/govtrue-ux/STANDARD.md": {
-      "sha256": "545404a6fee27f90e02c8f36b1813fe42bf01eb1628f7a6477d6fdb34d5ef791"
+      "sha256": "86ecd04b5685a744350fec35e3971b8f678d09f9b0923ed57ec38d52f6e64053"
     },
     "docs/govtrue-ux/WORKSPACES.md": {
-      "sha256": "8852be11d5e1d35b34d92678a7226dfcb95e6e92779705d0ca4b69bfb27c7f59"
+      "sha256": "72ae638f345a1a82aab0687d80e19aacbb782b632141ee067c5fae4ea773659f"
     },
     "docs/govtrue-ux/check.mjs": {
-      "sha256": "c0579fd75a04c9863b4ab5ceada41449c6c492cb9946fa8db6adab83d01c37ee"
+      "sha256": "55d4ed88e9a623a2f764c6b0647274d7e870d8a48f4e782863401652686f51c8"
     },
     "AGENTS.md": {
       "section": true,
-      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
+      "sha256": "b633bfa0160412be3fdad3f319cbfc284c5fd0184f1afde40b690de3fd2ac63b"
     },
     "CLAUDE.md": {
       "section": true,
-      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
+      "sha256": "b633bfa0160412be3fdad3f319cbfc284c5fd0184f1afde40b690de3fd2ac63b"
     },
     "GEMINI.md": {
       "section": true,
-      "sha256": "2415a11b53213ddc9820c6a63fbd69830739d265648b53a2a6a68c1b2e271725"
+      "sha256": "b633bfa0160412be3fdad3f319cbfc284c5fd0184f1afde40b690de3fd2ac63b"
     },
     ".github/copilot-instructions.md": {
       "section": true,
-      "sha256": "c2a98473595814ca74b0bfdd768cb46b1a756370a11e1016885a88abc1412118"
+      "sha256": "fd6175a01f2134fd637cf65b799216ea40cebe016f7af93325f55d632a7b28c2"
     },
     ".cursor/rules/govtrue-ux.mdc": {
-      "sha256": "cdfa3ff3327175934376e40611a390e04d755cb8312b3685130cf497920cf55e"
+      "sha256": "c8fc46773ac50eaddfd44da51c274fa2e3de0bcf1e219c2fc3160168f5fc81b0"
     },
     ".github/pull_request_template.md": {
       "section": true,
-      "sha256": "d75b9a0266f983299508fd6fcd674a518dc6cb773afd0c1f31d3ef51def557ed"
+      "sha256": "4423ec58f9498336c3f337ace433421ce0d040d4c3c2f07f88342664de295b79"
     }
   }
 }
