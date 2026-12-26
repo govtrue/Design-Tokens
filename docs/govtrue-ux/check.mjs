@@ -44,6 +44,26 @@ export function affectsUI(paths, roots) {
   });
 }
 
+// Compare committed blobs. Existing hosts can migrate without losing their controls.
+// This targets direct JSX use only. Reviewers check wrappers and prop spreads.
+export function headerSlots(source) {
+  return (source.match(/<(?:\w+\.)?AppShell\b(?:[^<>]|=>)*?\sheaderActions\s*=/g) ?? []).length;
+}
+
+function checkHeader(root) {
+  const git = args => execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  const changes = git(["diff", "--no-renames", "--diff-filter=AM", "--name-status", "-z",
+    "-G", "headerActions|AppShell", "HEAD^1", "HEAD", "--", "*.tsx", "*.jsx", "*.js"]).split("\0");
+  for (let i = 0; i + 1 < changes.length; i += 2) {
+    const path = changes[i + 1];
+    if (!affectsUI([path], ["web", "src", "demo"])) continue;
+    const before = changes[i] === "A" ? "" : git(["show", "HEAD^1:" + path]);
+    if (headerSlots(git(["show", "HEAD:" + path])) > headerSlots(before)) {
+      throw Error(path + " adds headerActions. Use workspaceActions for tasks or trueButton for assistant lookups.");
+    }
+  }
+}
+
 // Inspect text as data only. A reviewer decides whether the evidence is adequate.
 export function review(body) {
   const fields = new Map();
@@ -79,6 +99,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     // GitHub's PR merge ref has the base commit as its first parent.
     const paths = execFileSync("git", ["diff", "--name-only", "--no-renames", "-z", "HEAD^1", "HEAD"],
       { cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 }).split("\0");
+    checkHeader(root);
     if (affectsUI(paths, pin.uiRoots)) console.log("UX evidence format verified", review(event.pull_request.body ?? ""));
     else console.log("No matching UI files.");
   } else if (mode === "--review" && file) {

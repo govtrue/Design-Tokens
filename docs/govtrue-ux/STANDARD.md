@@ -1,6 +1,6 @@
 # GovTrue User Experience Standard
 
-**Version 1.1.0 · Maintained in GAX · Applies to new and changed experiences**
+**Version 1.2.0 · Maintained in GAX · Applies to new and changed experiences**
 
 A clerk who knows one GovTrue product should be able to use another without a tour. After an interruption they should know where they were, whether their action succeeded and what remains.
 
@@ -110,6 +110,17 @@ A search field does not make an editor a queue. A recoverable field error stays 
 - Keep each audience's tools intact. Preserve maps, calendars, packet readers, document canvases and native controls. On field devices distinguish saved locally, syncing, received and failed. Preserve public accessibility and privacy. Shared language can cross surfaces without copying staff layouts.
 
 **Visual defaults.** Use the host’s semantic tokens and 4 px spacing scale. Start with 24 px desktop and 16 px phone insets, 16 px between groups and 8 px within a group. Account for spacing already supplied by the shell. Use a 24/32 px heading on desktop, 20/28 px on phones, 16 px reading text and 14 px control text. Prefer relative type units. Aim for 44 px minimum touch targets and allow growth. Use one primary emphasis per task area. Keep the first useful row or blocking remedy visible at 390 × 844 with representative content.
+
+### Shared staff header
+
+A clerk switching applications should find the same controls in the same order.
+
+- GAX owns the global bar. Keep the navigation controls, municipality, signed-in user, Log out, Help and one True button at the far right. Preserve GAX responsive behavior. Do not add product buttons, badges or shortcuts, override header styles or use the legacy `headerActions` slot.
+- Route authorized assistant questions through `trueButton.onActivate`. For example, a clerk selects True to ask how many items are on the Obligations checklist. Keep the same access checks, source and municipality. If a new window is blocked, offer the lookup in context. Preserve the existing inactive state where True is unavailable.
+- Put task actions such as creating a license or assigning a request beside the workspace title (`workspaceActions`) or the affected record. Keep settings in product navigation. Routine work must remain possible without asking True.
+- Keep native, public, embedded and standalone experiences appropriate to their audience. Do not introduce a staff bar or assistant where none belongs.
+
+When changing a header, check wide and narrow screens, keyboard order, long names and return focus. Verify a single True entry, authorized and unavailable states, and fallback behavior. Move any existing shortcut only after verifying the task remains reachable. Record the result in UX checks.
 
 ### Shared visual decisions
 

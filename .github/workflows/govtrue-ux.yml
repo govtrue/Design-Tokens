@@ -20,5 +20,5 @@ jobs:
           persist-credentials: false
       - name: Verify versioned guidance and UI review evidence
         run: |
-          echo '183c0ab90bef15a1707868c9e7dcb6b1da8b587ceed2bb400bd529b610534897  docs/govtrue-ux/pin.json' | sha256sum --check
+          echo '5a8f317a623eca4e941390b4dd58c34d16d43928cd4855c8156cb7cc90cf86fb  docs/govtrue-ux/pin.json' | sha256sum --check
           node docs/govtrue-ux/check.mjs --ci
